@@ -1,1 +1,1 @@
-This Repository is a summary of the SBTM team preparing for the Smart Model Car Competition. A general description of the tournament can be found at "http://race.acelab.org".
+This Repository is a summary of the SBTM team preparing for the 2019 Smart Model Car Competition. A general description of the tournament can be found at "http://race.acelab.org".
